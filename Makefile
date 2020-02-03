@@ -1,4 +1,7 @@
-.PHONY: sync push pull
+.PHONY: all sync push pull
+all: frame.png
+%.png: %.dot
+	dot -Tpng -o $@ $<
 sync: pull push
 pull:
 	git pull -v

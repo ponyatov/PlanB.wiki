@@ -1,0 +1,14 @@
+digraph {
+    rankdir=LR
+    Frame -> Primitive -> Symbol
+            Primitive -> String
+            Primitive -> Number -> Integer
+    Frame -> Container -> Vector
+            Container -> Stack
+            Container -> Dict
+    Frame -> Active -> VM
+            Active -> Cmd
+            Active -> Seq
+    Frame -> IO -> Net -> Web
+    Frame -> GUI
+}
