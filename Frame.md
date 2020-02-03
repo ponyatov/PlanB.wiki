@@ -12,3 +12,4 @@ class Frame:
 * `slot` attributes = object graph edges = dictionary
 * `nest` nested elements = AST subgraphs = vector = stack
 
+![](frame.png)
