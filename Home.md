@@ -18,3 +18,6 @@ $ make install
 ## FORTH-like script language 
 
 This system uses FORTH-like script language for automation and active elements.
+
+* `#` [[comments]]
+* [[quit]]
