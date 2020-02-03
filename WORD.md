@@ -1,0 +1,1 @@
+`WORD` `( -- token )` parse single token from source code ([[Frame]]-inherited literal)
